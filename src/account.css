@@ -1,0 +1,122 @@
+.account a {color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.account header {grid-template-columns:1fr auto auto;gap:32px}
+.account header a:first-child {justify-self:start}
+.account header a,.account header button {font-size:14px;font-weight:500;gap:8px}
+.account header button {border-left:1px solid var(--border);padding-left:30px}
+.account .eyebrow {justify-content:flex-start}
+.account p,.account small {color:var(--muted);font-size:15px;line-height:1.5}
+.account h1 {font-size:clamp(48px,5.6vw,76px);margin:8px 0}
+.account h2 {font-size:34px;letter-spacing:-.02em}
+.account label {display:block;font-size:14px;font-weight:550;margin:22px 0 8px}
+.account label small {float:right;font-size:13px;font-weight:400}
+.account input,.account textarea {
+  width:100%;border:1px solid var(--border);border-radius:10px;padding:13px 14px;
+  background:white;color:inherit;font:inherit;font-size:16px;resize:vertical;
+}
+.account input:focus,.account textarea:focus {outline:1px solid #685b4e;outline-offset:0}
+.account .primary {color:white}
+.account .primary,.account .outline {gap:9px;font-size:14px}
+.account .outline {border-radius:32px;border:1px solid var(--border);padding:12px 20px}
+.account .outline:hover {border-color:var(--ink)}
+.account button:disabled {cursor:default;opacity:.48}
+.account [role=alert],.account .notice {margin:16px 0;color:#8c371b;font-size:14px;overflow-wrap:anywhere}
+.account>.notice,.account>p {padding:28px 5%;text-align:center}
+.account .notice {display:flex;align-items:center;gap:8px;color:#31553f}
+.login-layout {
+  display:grid;grid-template-columns:1fr 1fr;background:white;
+  max-width:1000px;width:90%;margin:clamp(26px,8vh,120px) auto;border-radius:22px;
+  box-shadow:0 20px 64px #3e332509;overflow:hidden;border:1px solid #edeae4;
+}
+.login-art {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:32px;
+  background:linear-gradient(150deg,#f1eee7,#e6e0d6);padding:32px}
+.login-art img {width:90%;height:clamp(255px,46vh,450px);object-fit:contain;filter:drop-shadow(4px 14px 9px #3723112b)}
+.login-form {padding:clamp(40px,6vw,74px) 12%}
+.login-form .primary {margin:26px 0 17px;width:100%}
+.login-form .quiet-link {display:block;text-align:center;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.password-box {position:relative}
+.password-box input {padding-right:48px}
+.password-box button {position:absolute;right:0;top:0;height:100%;width:46px}
+.studio {max-width:1160px;width:90%;margin:clamp(32px,6vh,90px) auto 80px;overflow-wrap:anywhere}
+.studio>a.primary {margin-top:22px}
+.studio-heading,.summary-line,.collection-row,.row-actions,.picker h2 {display:flex;align-items:center;gap:14px}
+.studio-heading,.picker h2 {justify-content:space-between}
+.studio-heading .primary {flex-shrink:0}
+.summary-line {color:var(--muted);font-size:14px;margin:10px 0 28px;gap:9px}
+.first-collection,.edit-fields,.picker,.collection-row {background:white;border-radius:18px;border:1px solid #e8e4de;padding:26px}
+.first-collection {text-align:center;padding:64px 16px}
+.first-collection>div {display:flex;align-items:center;justify-content:center;margin:0 auto 27px}
+.first-collection img {height:min(32vw,160px);margin:0 -2%;filter:drop-shadow(1px 6px 5px #251a141a)}
+.first-collection img:nth-child(2) {z-index:1;transform:scale(1.08)}
+.first-collection p,.picker p {margin:8px 0 18px}
+.picker h2 small {font:500 14px 'DM Sans',sans-serif;letter-spacing:normal}
+.collection-row {margin-top:14px;gap:24px}
+.collection-row>div:nth-child(2) {min-width:0}
+.collection-row img {width:88px;height:112px;object-fit:contain;background:var(--paper);padding:10px;border-radius:9px}
+.collection-row small {font-size:12px;font-weight:600;border-radius:24px;background:#eeeae6;display:inline-block;padding:2px 10px}
+.collection-row .live {color:#385a41;background:#e1eee0}
+.collection-row p {font-size:13px}
+.row-actions {margin-left:auto;gap:24px;font-size:14px;flex-shrink:0}
+.row-actions button {gap:6px}
+.edit-layout {display:grid;grid-template-columns:2fr 3fr;align-items:start;gap:24px;margin-top:28px}
+.edit-fields {position:sticky;top:20px}
+.edit-buttons {display:grid;gap:12px;margin-top:24px;font-size:14px}
+.edit-buttons button:last-child {height:34px}
+.pick-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:18px 12px}
+.pick-grid button {display:block;font-weight:550;font-size:14px;align-self:start}
+.pick-photo {height:clamp(128px,14vw,205px);display:block;background:var(--paper);position:relative;border:1px solid transparent;border-radius:12px;padding:16px;margin-bottom:8px}
+.pick-photo img {width:100%;height:100%;object-fit:contain}
+.pick-photo i {width:23px;height:23px;display:grid;place-items:center;border-radius:100%;position:absolute;top:7px;right:7px;background:white;border:1px solid var(--border)}
+.pick-grid [aria-pressed=true] .pick-photo {border-color:var(--ink)}
+.pick-grid [aria-pressed=true] i {background:var(--ink);color:white}
+.view-collections {margin:auto;max-width:90vw;overflow-wrap:anywhere;gap:5px;min-height:24px}
+.has-collections {max-width:94vw;overflow-wrap:anywhere}
+.has-collections .custom-title {font-size:clamp(44px,5vw,76px);text-wrap:balance}
+.collection-copy {font-size:15px;color:var(--muted);line-height:1.45;max-width:56ch;margin:-6px auto 18px}
+.collection-list {margin-bottom:22px;max-height:35svh;overflow:auto}
+.collection-list button {display:grid;grid-template-columns:48px 1fr auto;gap:14px;text-align:left;width:100%;padding:10px;border-radius:10px;font-size:16px;font-weight:550;overflow-wrap:anywhere}
+.collection-list button[aria-pressed=true],.collection-list button:hover {background:var(--paper)}
+.collection-list img {width:44px;height:55px;object-fit:contain}
+.collection-list small {display:block;font-weight:400;color:var(--muted);margin-top:4px}
+.details .eyebrow {overflow-wrap:anywhere}
+@media(max-width:900px) {
+  .edit-layout {display:flex;flex-direction:column;gap:10px}
+  .edit-fields {display:contents;position:static}
+  .edit-fields h2 {display:none}
+  .edit-layout label {width:100%;margin:8px 0 0}
+  .edit-buttons {width:100%;order:3;margin-top:8px}
+  .picker {margin-top:12px;width:100%;padding:18px}
+  .pick-photo {height:19vw}
+}
+@media(max-width:760px),(max-aspect-ratio:4/5) {
+  .tools .account-button {display:none}
+  .login-layout {display:block;max-width:480px}
+  .login-art {padding:16px;background:linear-gradient(135deg,#ede9de,#e7dfd1)}
+  .login-art .eyebrow {display:none}
+  .login-art img {height:clamp(110px,21svh,180px)}
+  .login-form {padding:28px 7%}
+  .account header {gap:16px}
+  .account header button {padding-left:15px}
+  .account header a,.account header button {font-size:13px;gap:4px}
+  .collection-row {flex-wrap:wrap;gap:14px;padding:18px}
+  .collection-row img {width:70px;height:92px}
+  .collection-row>div:nth-child(2) {flex:1}
+  .row-actions {width:100%;justify-content:flex-end;gap:18px}
+  .studio-heading {flex-wrap:wrap}
+  .account h2 {font-size:29px}
+}
+@media(max-width:540px) {
+  .pick-grid {grid-template-columns:repeat(2,1fr)}
+  .pick-photo {height:36vw;padding:10px}
+  .picker p,.summary-line {font-size:13px}
+  .account header {gap:10px}
+  .account header button {padding-left:10px}
+  .studio-heading .primary {width:100%}
+  .account .outline {padding:10px 15px}
+  .first-collection img {height:27vw}
+  .has-collections .custom-title {font-size:11vw}
+}
+@media(orientation:landscape) and (max-height:540px) {
+  .intro.has-collections {display:grid;gap:9px}
+  .intro.has-collections h1 {font-size:34px}
+  .collection-copy {margin:0}
+}
